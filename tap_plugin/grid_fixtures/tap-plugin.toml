@@ -55,6 +55,7 @@ WILDCARD_LINK__grid_fixtures = "edges/WILDCARD_LINK.edge.json"
 # The one dimension this plugin writes (tap.playground), declared so core's id-keyed dimension map
 # (tap#711) can resolve it on a running grid; nothing is minted.
 dimension = "grift/dimension.grift.json"
+run_configuration = "grift/run-configuration.grift.json"
 
 [[boot.records]]
 name = "ci"

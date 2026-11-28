@@ -26,6 +26,7 @@ import logging
 import uuid
 from typing import Any
 
+from tap_cares import NOT_CONFIGURABLE
 from tap_cares.collectors import CollectorBase
 from tap_grid.grift.upgrade import build_header
 
@@ -67,6 +68,13 @@ def _leaf(token: str, name: str, *, is_open: bool) -> dict[str, Any]:
 
 class CanaryCollector(CollectorBase):
     """Emit a fixed two-node/one-edge GRIFT batch with no network I/O."""
+
+    # Nothing to configure: its one run configuration is this plugin's seed
+    # (grift/run-configuration.grift.json, req-tap-cares-runconfig-not-configurable-1).
+    RUN_CONFIGURATION = NOT_CONFIGURABLE
+    # A fixed, idempotent batch: two runs at once write the same nodes, so neither overlap is allowed.
+    OVERLAP_WITHIN_CONFIGURATION = False
+    OVERLAP_ACROSS_CONFIGURATIONS = False
 
     def run(self) -> None:
         alpha = _leaf("canary:leaf:alpha", "cold-boot-canary-alpha", is_open=True)
