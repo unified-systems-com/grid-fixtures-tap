@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.3.7...v0.4.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* needs TAP >= 0.6.0; a database holding the pre-reset chain must be reloaded.
+
+### Features
+
+* reset to one 0001_baseline at the TAP 0.6.0 floor ([b9618c0](https://github.com/unified-systems-com/grid-fixtures-tap/commit/b9618c0107a8bc42ecf20c17e782d75582b5f4b6))
+* run configurations: the cold-boot canary cut-over ([a5f9a4b](https://github.com/unified-systems-com/grid-fixtures-tap/commit/a5f9a4bbc3306c6848cde4bf9b1227b01f64fdf0))
+
 ## [0.3.7](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.3.6...v0.3.7) (2026-11-25)
 
 
