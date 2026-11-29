@@ -25,9 +25,9 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    # Pinned to tap v0.5.0 (af6c940e), the release this plugin's 0005_history_event_time migration
-    # targets; from this pin plugin-ci also runs `makemigrations --check` over the plugin's
-    # models. Renovate does not track this pin: move it on purpose.
-    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@af6c940e52bc68b50add3b9ff63e600da8265e58
+    # Pinned to tap v0.6.0 (9006ac12), the compatibility floor this plugin's 0001_baseline
+    # targets; plugin-ci at this pin runs `makemigrations --check` over the plugin's models.
+    # Renovate does not track this pin: move it on purpose.
+    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@9006ac12107c406fbf12a650dd4e8eb6492e86c9
     with:
       plugin_slug: grid_fixtures
