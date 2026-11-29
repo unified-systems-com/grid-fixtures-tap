@@ -19,6 +19,7 @@ import pytest
 from tap_cares.models import CollectionJobStatus, Collector
 from tap_cares.registry import reconcile_collector_nodes
 from tap_cares.services import run_collection
+from tap_cares.tests.fakes import seed_test_configurations
 from tap_grid.batch import produced_batches
 
 _CANARY_KEY = "grid_fixtures:canary"
@@ -30,6 +31,7 @@ def test_canary_lands_two_leaves_and_one_edge():
 
     # The canary is registered by grid_fixtures.ready(); materialize its on-grid node.
     reconcile_collector_nodes()
+    seed_test_configurations()  # its one not-configurable configuration, as the plugin's seed writes it
     collector = Collector.objects.get(collector_registry=_CANARY_KEY)
 
     job = run_collection(collector)
@@ -46,6 +48,7 @@ def test_canary_is_idempotent():
     from tap_plugin.grid_fixtures.models.pg_leaf import PgLeaf
 
     reconcile_collector_nodes()
+    seed_test_configurations()  # its one not-configurable configuration, as the plugin's seed writes it
     collector = Collector.objects.get(collector_registry=_CANARY_KEY)
 
     run_collection(collector)

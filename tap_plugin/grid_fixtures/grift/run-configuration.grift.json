@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "grift_version": "1",
+    "spine_version": 2,
+    "type_versions": {
+      "CONFIGURES": 1,
+      "batch": 2,
+      "collector": 2,
+      "run_configuration": 1
+    }
+  },
+  "_reserved": {},
+  "batches": [
+    {
+      "batch_entity": {
+        "entity_id": "01a223ff-38dc-7767-9e52-5f135382ec0f",
+        "entity_type": "batch",
+        "name": "grid_fixtures run configurations v0",
+        "dimensions": {}
+      },
+      "batch_node": {
+        "source": "tap_plugin.grid_fixtures.grift.run-configuration",
+        "name": "grid_fixtures run configurations v0",
+        "description": "The plugin's not-configurable run configurations, one per collector (req-tap-cares-runconfig-not-configurable-1): no settings and no secret, so each collector runs exactly as before. Schedules target these, not the collectors (req-tap-cares-runconfig-selection-1)."
+      },
+      "nodes": [
+        {
+          "entity": {
+            "entity_id": "01a223ff-38dc-7767-9e52-5f11ea5839cc",
+            "entity_type": "run_configuration",
+            "name": "Cold-boot canary",
+            "dimensions": {
+              "tap_cares": "run_configuration"
+            }
+          },
+          "node": {
+            "name": "Cold-boot canary",
+            "description": "The canary collector's only configuration; it has nothing to configure.",
+            "configurability": "not_configurable",
+            "settings": {},
+            "seeded_by": "plugin:grid_fixtures"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "entity": {
+            "entity_id": "01a223ff-38dc-7767-9e52-5f12d27010d0",
+            "entity_type": "edge",
+            "dimensions": {}
+          },
+          "edge": {
+            "edge_type": "CONFIGURES",
+            "properties": {},
+            "from_entity_id": "01a223ff-38dc-7767-9e52-5f11ea5839cc",
+            "to_key": {
+              "entity_type": "collector",
+              "key": {
+                "collector_registry": "grid_fixtures:canary"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

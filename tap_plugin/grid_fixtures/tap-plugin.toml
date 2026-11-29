@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.3.7" # x-release-please-version
-requires_tap = ">=0.5.0"  # 0005_history_event_time depends on tap_grid 0024 (core v0.5.0: event time on history rows)
+requires_tap = ">=0.6.0"  # the 0.6.0 reset: 0001_baseline depends on tap_grid 0001_baseline (COMPAT_FLOOR)
 slug = "grid_fixtures"
 name = "Grid Fixtures"
 description = "Neutral core-test node + edge vocabulary — query-pattern nodes (pg_*) plus edge-constraint archetype nodes and typed/constrained edges the core suites import."
@@ -55,6 +55,7 @@ WILDCARD_LINK__grid_fixtures = "edges/WILDCARD_LINK.edge.json"
 # The one dimension this plugin writes (tap.playground), declared so core's id-keyed dimension map
 # (tap#711) can resolve it on a running grid; nothing is minted.
 dimension = "grift/dimension.grift.json"
+run_configuration = "grift/run-configuration.grift.json"
 
 [[boot.records]]
 name = "ci"
