@@ -16,19 +16,25 @@ It lives in `grid_fixtures` — the neutral graph-fixture plugin whose node/edge
 vocabulary it emits — so it is fully self-contained (no cross-plugin import) and,
 like the rest of grid_fixtures, ships only into dev/test profiles, never a lean
 customer profile. All entity ids are `uuid5`-derived, so re-running against an
-existing grid is an idempotent no-op (a valid SUCCESSFUL gate outcome) rather than
-a duplicate.
+existing grid is an idempotent no-op (a run that closes `complete`, a valid gate
+outcome) rather than a duplicate.
+
+It reports through the run context core hands it (`run(self, ctx)`,
+req-tap-cares-run-report): it reads nothing upstream, so it declares no scopes.
 """
 
 from __future__ import annotations
 
 import logging
 import uuid
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from tap_cares import NOT_CONFIGURABLE
 from tap_cares.collectors import CollectorBase
 from tap_grid.grift.upgrade import build_header
+
+if TYPE_CHECKING:
+    from tap_cares.run_context import CollectionContext
 
 logger = logging.getLogger(__name__)
 
@@ -76,7 +82,9 @@ class CanaryCollector(CollectorBase):
     OVERLAP_WITHIN_CONFIGURATION = False
     OVERLAP_ACROSS_CONFIGURATIONS = False
 
-    def run(self) -> None:
+    def run(self, ctx: CollectionContext) -> None:
+        # It reads nothing upstream, and says so (req-tap-cares-run-conclusion-2).
+        ctx.report.declare_no_scopes()
         alpha = _leaf("canary:leaf:alpha", "cold-boot-canary-alpha", is_open=True)
         omega = _leaf("canary:leaf:omega", "cold-boot-canary-omega", is_open=False)
         document = {
@@ -117,6 +125,6 @@ class CanaryCollector(CollectorBase):
         # Format "1" header: the spine version and every carried type's version, read from this
         # grid's catalog once the batch is complete. Core refuses format "0" documents from 0.5.0.
         document["metadata"] = build_header(document)
-        self.submit_grift(document)
-        self.summary = "Cold-boot canary: 2 leaf nodes + 1 link emitted offline."
+        ctx.submit_grift(document)
+        ctx.report.set_summary("Cold-boot canary: 2 leaf nodes + 1 link emitted offline.")
         logger.info("[2d5f] cold-boot canary emitted its fixed offline batch")
