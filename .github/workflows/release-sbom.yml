@@ -24,8 +24,8 @@ jobs:
       contents: read
       id-token: write
       attestations: write
-    # Pinned to tap v0.6.0 (9006ac12): from this pin the release refuses a requires_tap floor
+    # Pinned to tap v0.6.4 (85577c0c): from this pin the release refuses a requires_tap floor
     # below core's COMPAT_FLOOR (req-tap-plugin-extdev-compat-floor-4). Move it on purpose.
-    uses: unified-systems-com/tap/.github/workflows/plugin-release-sbom.yml@4c715006f3a71a2442d68705e689978eed1760d7
+    uses: unified-systems-com/tap/.github/workflows/plugin-release-sbom.yml@85577c0c3b2414da843ea72e54834b2ba097ef45
     with:
       plugin_slug: grid_fixtures

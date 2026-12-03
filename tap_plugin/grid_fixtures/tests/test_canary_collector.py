@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import pytest
 
-from tap_cares.models import CollectionJobStatus, Collector
+from tap_cares.models import Collector
 from tap_cares.registry import reconcile_collector_nodes
 from tap_cares.services import run_collection
 from tap_cares.tests.fakes import seed_test_configurations
@@ -37,7 +37,8 @@ def test_canary_lands_two_leaves_and_one_edge():
     job = run_collection(collector)
     job.refresh_from_db()
 
-    assert job.status == CollectionJobStatus.SUCCESSFUL, job.summary
+    assert (job.status, job.conclusion) == ("complete", "complete"), job.report
+    assert job.report["scopes_declared"] == "none"
     assert len(produced_batches(job.entity_id)["imported"]) == 1
     assert PgLeaf.objects.filter(kind="cold_boot_canary").count() == 2
 

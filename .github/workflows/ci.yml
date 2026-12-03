@@ -25,9 +25,9 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    # Pinned to tap v0.6.0 (9006ac12), the compatibility floor this plugin's 0001_baseline
-    # targets; plugin-ci at this pin runs `makemigrations --check` over the plugin's models.
+    # Pinned to tap v0.6.4 (85577c0c), the release requires_tap names (the run report,
+    # tap#1447); plugin-ci at this pin runs `makemigrations --check` over the plugin's models.
     # Renovate does not track this pin: move it on purpose.
-    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@4c715006f3a71a2442d68705e689978eed1760d7
+    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@85577c0c3b2414da843ea72e54834b2ba097ef45
     with:
       plugin_slug: grid_fixtures
