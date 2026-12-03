@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.4.0" # x-release-please-version
+plugin_version = "0.4.1" # x-release-please-version
 requires_tap = ">=0.6.4"  # the run report (tap#1447); 0001_baseline still depends on tap_grid 0001_baseline (COMPAT_FLOOR)
 slug = "grid_fixtures"
 name = "Grid Fixtures"
@@ -60,4 +60,4 @@ run_configuration = "grift/run-configuration.grift.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "82d45b9e63a00b890b49aa47a38c5afbff86d99721081236c8d2635c0bb7c943"
+sha256 = "6f9c9bac959d43a28318e8e01168f500763c0434625ce8df76b6c747e746349a"

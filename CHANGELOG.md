@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.1](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.4.0...v0.4.1) (2026-12-03)
+
+
+### Features
+
+* cut over the canary collector to the run report (tap[#1447](https://github.com/unified-systems-com/grid-fixtures-tap/issues/1447)) ([35b8600](https://github.com/unified-systems-com/grid-fixtures-tap/commit/35b860063e4d8e0998db444068057ac7d273abe7))
+* cut over to the run report (tap[#1447](https://github.com/unified-systems-com/grid-fixtures-tap/issues/1447)) ([341cc5a](https://github.com/unified-systems-com/grid-fixtures-tap/commit/341cc5ac4e19023ac6cf39c531b03f496b69b9a6))
+* require core v0.6.4, the run report's release ([b8c739d](https://github.com/unified-systems-com/grid-fixtures-tap/commit/b8c739d8d429bad5166ff047bbe7da3eee6a90aa))
+
 ## [0.4.0](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.3.7...v0.4.0) (2026-11-29)
 
 
