@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.2](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.4.1...v0.4.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **grift:** seeded CARES nodes inherit their dimension from core ([aa01a4f](https://github.com/unified-systems-com/grid-fixtures-tap/commit/aa01a4f51c38455601db508e53a16b800c5f107c))
+* **grift:** seeded CARES nodes inherit their dimension from core ([846511f](https://github.com/unified-systems-com/grid-fixtures-tap/commit/846511f9c3efee7d146cacc03f965dbc3e110186))
+
 ## [0.4.1](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.4.0...v0.4.1) (2026-12-03)
 
 
