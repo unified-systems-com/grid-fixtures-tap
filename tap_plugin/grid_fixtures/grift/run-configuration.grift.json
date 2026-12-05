@@ -29,9 +29,7 @@
             "entity_id": "01a223ff-38dc-7767-9e52-5f11ea5839cc",
             "entity_type": "run_configuration",
             "name": "Cold-boot canary",
-            "dimensions": {
-              "tap_cares": "run_configuration"
-            }
+            "dimensions": {}
           },
           "node": {
             "name": "Cold-boot canary",
