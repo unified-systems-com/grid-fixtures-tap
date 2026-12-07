@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.4.2" # x-release-please-version
+plugin_version = "0.4.3" # x-release-please-version
 requires_tap = ">=0.7.1"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); 0001_baseline still depends on tap_grid 0001_baseline (COMPAT_FLOOR)
 slug = "grid_fixtures"
 name = "Grid Fixtures"
