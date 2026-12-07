@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.3](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.4.2...v0.4.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1 with the boot-record identity block (tap[#1760](https://github.com/unified-systems-com/grid-fixtures-tap/issues/1760)) ([a30f40c](https://github.com/unified-systems-com/grid-fixtures-tap/commit/a30f40cea15342fef8ab7036716aa19aa658411b))
+* raise the tap floor to v0.7.1 with the boot-record identity block (tap[#1760](https://github.com/unified-systems-com/grid-fixtures-tap/issues/1760)) ([cfdac5c](https://github.com/unified-systems-com/grid-fixtures-tap/commit/cfdac5cbc569b529d8032d4fdfdd04e522cc47ad))
+
 ## [0.4.2](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.4.1...v0.4.2) (2026-12-05)
 
 
