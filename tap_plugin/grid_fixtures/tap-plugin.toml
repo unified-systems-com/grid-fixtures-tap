@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.4.3" # x-release-please-version
-requires_tap = ">=0.7.1"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); 0001_baseline still depends on tap_grid 0001_baseline (COMPAT_FLOOR)
+requires_tap = ">=0.8.0"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); 0001_baseline still depends on tap_grid 0001_baseline (COMPAT_FLOOR)
 slug = "grid_fixtures"
 name = "Grid Fixtures"
 description = "Neutral core-test node + edge vocabulary — query-pattern nodes (pg_*) plus edge-constraint archetype nodes and typed/constrained edges the core suites import."
