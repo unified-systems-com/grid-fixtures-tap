@@ -13,7 +13,9 @@ name: release-sbom
 
 on:
   push:
-    tags: ["v*"]
+    # Release tags only: a candidate (vX.Y.Z-rc.N) is a plain git tag that core's records pin while
+    # its tap PR is open. It must not start a release SBOM and attestation run (fleet-010, atc2).
+    tags: ["v*", "!v*-rc.*"]
   workflow_dispatch: {}
 
 permissions: {}
