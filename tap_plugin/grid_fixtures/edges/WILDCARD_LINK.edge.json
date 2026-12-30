@@ -1,5 +1,6 @@
 {
   "slug": "WILDCARD_LINK__grid_fixtures",
   "name": "Wildcard Link",
-  "description": "Fully unconstrained fixture edge \u2014 no source/target restrictions (tests wildcard endpoints)."
+  "description": "Fully unconstrained fixture edge \u2014 no source/target restrictions (tests wildcard endpoints).",
+  "at_most_one_live_per_source": false
 }

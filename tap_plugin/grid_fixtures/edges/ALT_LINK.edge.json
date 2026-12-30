@@ -1,5 +1,6 @@
 {
   "slug": "ALT_LINK__grid_fixtures",
   "name": "Alt Link",
-  "description": "A SECOND edge type permitted between the same node pair as CONSTRAINED_LINK (tests multiple edge types between one pair)."
+  "description": "A SECOND edge type permitted between the same node pair as CONSTRAINED_LINK (tests multiple edge types between one pair).",
+  "at_most_one_live_per_source": false
 }
