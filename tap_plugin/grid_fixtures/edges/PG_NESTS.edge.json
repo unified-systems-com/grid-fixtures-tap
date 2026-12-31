@@ -2,5 +2,6 @@
   "slug": "PG_NESTS__grid_fixtures",
   "name": "PG Nests",
   "description": "Playground edge for constructing compound / nested graph shapes. Wildcard endpoints (no source/target constraints).",
-  "default_dimensions": {"tap.playground": "gridkin"}
+  "default_dimensions": {"tap.playground": "gridkin"},
+  "at_most_one_live_per_source": false
 }

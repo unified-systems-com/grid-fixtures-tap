@@ -2,5 +2,6 @@
   "slug": "PG_LINKS__grid_fixtures",
   "name": "PG Links",
   "description": "Generic directional playground edge. Wildcard endpoints (no source/target constraints) so Gridkin fixtures can build any topology.",
-  "default_dimensions": {"tap.playground": "gridkin"}
+  "default_dimensions": {"tap.playground": "gridkin"},
+  "at_most_one_live_per_source": false
 }

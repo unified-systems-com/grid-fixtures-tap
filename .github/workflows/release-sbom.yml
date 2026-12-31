@@ -13,7 +13,9 @@ name: release-sbom
 
 on:
   push:
-    tags: ["v*"]
+    # Release tags only: a candidate (vX.Y.Z-rc.N) is a plain git tag that core's records pin while
+    # its tap PR is open. It must not start a release SBOM and attestation run (fleet-010, atc2).
+    tags: ["v*", "!v*-rc.*"]
   workflow_dispatch: {}
 
 permissions: {}
@@ -24,8 +26,8 @@ jobs:
       contents: read
       id-token: write
       attestations: write
-    # Pinned to tap v0.7.1 (9556e367): from this pin the release refuses a requires_tap floor
+    # Pinned to tap v0.10.0-rc.1 (2ec96262): from this pin the release refuses a requires_tap floor
     # below core's COMPAT_FLOOR (req-tap-plugin-extdev-compat-floor-4). Move it on purpose.
-    uses: unified-systems-com/tap/.github/workflows/plugin-release-sbom.yml@9556e3670b1bc90351bae0b89fd4bb5f6fc2e831
+    uses: unified-systems-com/tap/.github/workflows/plugin-release-sbom.yml@2ec962621b5826807c46a040c4c0dda9374ae2cc # v0.10.0-rc.1
     with:
       plugin_slug: grid_fixtures

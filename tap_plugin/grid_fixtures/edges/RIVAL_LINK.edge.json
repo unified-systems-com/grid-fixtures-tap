@@ -1,5 +1,6 @@
 {
   "slug": "RIVAL_LINK__grid_fixtures",
   "name": "Rival Link",
-  "description": "A second symmetric self-referential fixture edge, paired with SYMMETRIC_LINK (tests two self-edge types on one pair)."
+  "description": "A second symmetric self-referential fixture edge, paired with SYMMETRIC_LINK (tests two self-edge types on one pair).",
+  "at_most_one_live_per_source": false
 }
