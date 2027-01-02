@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.1](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.5.0...v0.5.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* require tap 0.10.0 ([6540495](https://github.com/unified-systems-com/grid-fixtures-tap/commit/6540495d2d7fa85e8f599fd10009974b58fbc2f2))
+* require tap 0.10.0 ([38c138b](https://github.com/unified-systems-com/grid-fixtures-tap/commit/38c138b99e5384aa9b6e9928c3f2d14d2562e5cb))
+
 ## [0.5.0](https://github.com/unified-systems-com/grid-fixtures-tap/compare/v0.4.3...v0.5.0) (2026-12-31)
 
 
